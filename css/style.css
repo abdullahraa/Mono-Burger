@@ -1,0 +1,63 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #fff8ed; color: #35221d; line-height: 1.6; }
+header, footer { background: #671e25; color: white; padding: 18px 6%; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
+.brand { font-size: 22px; font-weight: bold; }
+header a, footer a { color: white; text-decoration: none; }
+nav { display: flex; gap: 16px; flex-wrap: wrap; }
+nav a[aria-current="page"] { border-bottom: 2px solid #ffcd83; }
+.hero { background: #8b2932; color: white; display: flex; align-items: center; justify-content: space-between; gap: 30px; padding: 50px 6%; }
+.hero h1 { font-size: 38px; line-height: 1.2; margin: 10px 0; }
+.hero img { width: 42%; max-width: 440px; }
+.eyebrow { color: #ffe1ae; font-weight: bold; }
+.button { display: inline-block; background: #ffcd83; color: #35221d; padding: 10px 18px; border-radius: 6px; text-decoration: none; font-weight: bold; }
+.content { max-width: 1100px; margin: auto; padding: 24px 20px; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+article { background: white; padding: 18px; border: 1px solid #e4c9ae; border-radius: 8px; }
+img { max-width: 100%; height: auto; }
+.about-image { width: 320px; }
+table { border-collapse: collapse; width: 100%; background: white; }
+th, td { padding: 10px; border: 1px solid #e4c9ae; text-align: left; }
+th { background: #671e25; color: white; }
+footer a { text-decoration: underline; }
+@media (max-width: 600px) {
+  .hero { flex-direction: column; align-items: flex-start; }
+  .hero img { width: 100%; }
+  .hero h1 { font-size: 30px; }
+  .cards { grid-template-columns: 1fr; }
+}
+
+form {
+    max-width: 550px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea, select {
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 16px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #671e25;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8b2932;
+}
+
+input:focus, textarea:focus, select:focus,
+button:focus-visible, a:focus-visible {
+    outline: 2px solid #671e25;
+    outline-offset: 3px;
+}

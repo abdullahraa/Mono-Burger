@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" role="img" aria-label="Illustrated burger">
+<rect width="480" height="330" rx="24" fill="#f7d8a7"/>
+<ellipse cx="240" cy="275" rx="190" ry="27" fill="#a7433d" opacity=".25"/>
+<ellipse cx="240" cy="266" rx="174" ry="25" fill="#fff7e9"/>
+<path d="M98 148 Q99 62 240 62 Q381 62 382 148 Z" fill="#d88b31" stroke="#aa6124" stroke-width="4"/>
+<g fill="#fff0c3"><ellipse cx="160" cy="104" rx="9" ry="3" transform="rotate(-25 160 104)"/><ellipse cx="215" cy="86" rx="9" ry="3"/><ellipse cx="276" cy="101" rx="9" ry="3" transform="rotate(25 276 101)"/><ellipse cx="322" cy="119" rx="9" ry="3"/><ellipse cx="235" cy="128" rx="9" ry="3"/></g>
+<path d="M100 151 Q120 144 143 156 T189 156 T235 156 T281 156 T327 156 T380 151 L380 171 Q355 183 330 172 T280 173 T230 173 T180 173 T130 173 L100 171 Z" fill="#50823b"/>
+<rect x="106" y="174" width="268" height="15" rx="7" fill="#c9483a"/>
+<rect x="98" y="188" width="284" height="35" rx="17" fill="#663924"/>
+<path d="M105 188 H375 L315 211 L260 194 L214 214 L167 194 Z" fill="#f5bc40"/>
+<path d="M104 225 H376 Q367 258 332 258 H148 Q113 258 104 225 Z" fill="#d88b31" stroke="#aa6124" stroke-width="4"/>
+</svg>

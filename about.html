@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mono Burger | About</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">MONO BURGER</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="content">
+      <h1>About Mono Burger</h1>
+      <h2>Who we are</h2>
+      <p>Mono Burger is a restaurant in Al-Mansour, Baghdad, serving burgers, fried chicken and side dishes.</p>
+      <p>Our goal is to provide tasty meals, good service and an enjoyable dining experience for customers.</p>
+      <img class="about-image" src="images/burger.svg" alt="Illustration of a burger with cheese and vegetables">
+    </section>
+    <section class="content">
+      <h2>Sample Menu</h2>
+      <label for="category">Choose a category:</label>
+
+<select id="category">
+    <option value="all">All Meals</option>
+    <option value="beef">Beef</option>
+    <option value="chicken">Chicken</option>
+</select>
+      <table>
+        <thead><tr><th>Item</th><th>Category</th><th>Price (IQD)</th></tr></thead>
+        <tbody id="menu">
+          <tr data-category="beef"><td>MONO Burger</td><td>Beef</td><td>9000</td></tr>
+          <tr data-category="beef">
+    <td>MONO Double Burger</td>
+    <td>Beef</td>
+    <td>11000</td>
+</tr>
+
+<tr data-category="chicken">
+    <td>Funky Chicken</td>
+    <td>Chicken</td>
+    <td>9000</td>
+</tr>
+
+<tr data-category="chicken">
+    <td>Fire Dragon Chicken Burger</td>
+    <td>Chicken</td>
+    <td>9000</td>
+</tr>
+        </tbody>
+      </table>
+      <p>Sample menu for learning; check the official site for current prices.</p>
+    </section>
+  </main>
+  <footer>
+    <p>Unofficial student practice site — not the restaurant's official website.</p>
+    <a href="https://monoburgeriraq.com/">Official restaurant website</a>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
